@@ -1,4 +1,4 @@
-# Lighting: reference vs ours
+﻿# Lighting: reference vs ours
 
 This is a private study. Numbers come from 67 reference study frames (20 videos, 720x1280, captions masked), 539
 frames taken every 2 s for the grade stats, and 36 of our stills (540x960, scaled to 720-wide equivalents where pixel

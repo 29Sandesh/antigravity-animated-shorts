@@ -1,4 +1,4 @@
-# Grade: colour and tone, reference vs ours
+﻿# Grade: colour and tone, reference vs ours
 
 Folder: `references/grade/`. Scripts are in `scripts/`, data in `data/`, images in `out/`.
 

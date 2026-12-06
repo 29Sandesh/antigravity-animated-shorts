@@ -1,4 +1,4 @@
-# Characters: how the reference builds its 2D cast vs. our bridge cast
+﻿# Characters: how the reference builds its 2D cast vs. our bridge cast
 
 Private study. Reference frames, crops and side-by-sides stay inside `references/characters/`.
 No files under `your Remotion project` were edited and no new stills were rendered. Our numbers come from `toon.ts` (read only) and from stills already in `your Remotion project/out/bridge/test/`.

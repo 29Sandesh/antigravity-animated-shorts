@@ -1,4 +1,4 @@
-# Look-match study: shared context for every agent (read fully before starting)
+﻿# Look-match study: shared context for every agent (read fully before starting)
 
 ## Goal
 Our original 67 s vertical short "The Bridge That Fell for a Song" (1831 Broughton bridge, 74 marching soldiers) is

@@ -1,4 +1,4 @@
-# Depth cues, glow and framing: reference vs ours
+﻿# Depth cues, glow and framing: reference vs ours
 
 Private study. Only general rules and numbers are taken from the 20 reference videos: no traced shots, characters or props.
 Working folder: `references/depth/` (scripts, data, crops).

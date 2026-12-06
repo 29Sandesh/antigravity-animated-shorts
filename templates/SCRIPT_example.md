@@ -1,4 +1,4 @@
-# "The Bridge That Fell for a Song" — original script v1 (2026-10-30)
+﻿# "The Bridge That Fell for a Song" — original script v1 (2026-10-30)
 Format: the reference-Clips-style short (~55 s, ~3.7 words/s), the voice, our own characters + story.
 Facts: Broughton Suspension Bridge, Salford, 12 April 1831; 74 men of the 60th Rifle Corps marching four abreast;
 felt the bridge vibrate in time with their steps, found it amusing, some whistled a marching tune and stepped to it;

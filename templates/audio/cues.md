@@ -1,4 +1,4 @@
-# The Bridge That Fell for a Song - soundtrack cue sheet
+﻿# The Bridge That Fell for a Song - soundtrack cue sheet
 
 All sound is original: synthesized in numpy/scipy by `sfx_gen.py` / `instruments.py`, placed by `sfx.py` / `music.py`, mixed by `mix.py`.
 Voice = `voice/voice.wav`, gain only (no EQ, no compression, no pitch).
