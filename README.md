@@ -1,4 +1,4 @@
-﻿# Antigravity Animated Shorts
+﻿# 2D-in-3D Animated Shorts — Antigravity Free Skill
 
 The free Antigravity skill from the video **"How to Make Viral Animated Shorts Using Antigravity (Full Workflow)"**.
 
