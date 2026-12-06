@@ -31,3 +31,6 @@ Antigravity then follows `SKILL.md`: topic and facts, then script, then voice, t
 
 ## License
 The code and docs are MIT (see `LICENSE`). The reference frames are included for style study only.
+
+## Credits
+Adapted and converted for **Google Antigravity** from the original repository: [https://github.com/mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts).
