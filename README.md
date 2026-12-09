@@ -4,7 +4,17 @@ The free Antigravity skill from the video **"How to Make Viral Animated Shorts U
 
 It makes 55-70 s vertical animated story shorts: 2D characters in a colourful 3D world, with ink outlines, a painted town, lens blur, gliding cameras, a march score and sound effects. Everything is rendered with three.js inside Remotion on your own PC, with no AI video generator.
 
-Proven on **The Bridge That Fell for a Song**, a 67 s short about the 1831 Broughton bridge.
+Proven on **The Bridge That Fell for a Song**, a 60 s vertical short about the 1831 Broughton bridge.
+
+## 🎬 60-Second Demo Short ("The Bridge That Fell for a Song")
+
+Watch the full **60-second vertical 2D-in-3D animated short**, rendered in Three.js + Remotion with ink outlines, depth of field, narration, synthesized march score, and sound effects:
+
+<p align="center">
+  <a href="docs/demo/bridge-60s.mp4"><img src="docs/demo/bridge-preview.gif" alt="Preview of The Bridge That Fell for a Song 60s short (click to watch with sound)" width="300"></a>
+</p>
+
+**[▶ Watch the full 60s Short with sound (bridge-60s.mp4)](docs/demo/bridge-60s.mp4)**
 
 ## What's inside
 | Path | What it is |
